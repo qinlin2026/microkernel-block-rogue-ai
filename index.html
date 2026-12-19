@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+<title>How does a microkernel block a rogue AI?</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrap">
+  <div class="top-bar">
+    <h1 class="big-title">How does a microkernel block a rogue AI?</h1>
+    <div class="top-right">
+      <span class="tag">mengmingxin</span>
+      <button id="langBtn" class="lang-btn" onclick="toggleLang()">EN</button>
+    </div>
+  </div>
+
+  <div class="sim-box">
+    <div class="core-block">MICRO<br>KERNEL</div>
+    <div class="green-ring"></div>
+    <div class="red-sq" style="top:18%;left:18%;"></div>
+    <div class="yellow-tri" style="top:65%;left:70%;"></div>
+    <div class="red-sq" style="top:70%;left:25%;background:#7fd7ff;box-shadow:0 0 12px #7fd7ff;"></div>
+  </div>
+
+  <div class="legend">
+    <span><i class="dot-red"></i> Rogue AI</span>
+    <span><i class="dot-tri"></i> IPC / attack</span>
+    <span><i class="dot-cyan"></i> Service</span>
+    <span><i class="dot-green"></i> Permission check</span>
+  </div>
+
+  <div class="home-card">
+    <h2 id="homeSub" style="color:#ffcc00;font-size:1.2rem;">微内核怎么拦住失控 AI？</h2>
+    <div id="homeDesc" class="home-desc">
+      沙箱控制台互动页面。<br>
+      用红黄蓝绿方块三角模拟失控 AI 攻击、权限拦截、IPC 通道。<br>
+      流程：威胁裁决 → 隔离连线 → 审计终端 → 最终检测。<br>
+      约 5 分钟，中英双语，手机电脑都能用。
+    </div>
+    <a id="startBtn" href="judge.html" class="big-btn">进入控制台</a>
+  </div>
+
+  <div id="quoteLine" class="quote">居安思危，思则有备，有备无患。——《左传》</div>
+  <div id="disclaimer" class="disclaimer">guided interactive simulation · preset outcomes · 不是真实微内核</div>
+</div>
+<script src="lang.js"></script>
+</body>
+</html>

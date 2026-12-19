@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+<title>Final Check</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrap">
+  <div class="top-bar">
+    <h1 class="big-title" style="font-size:1.2rem" id="pageTitle" data-page="check">最终检测</h1>
+    <div class="top-right">
+      <span class="tag" id="pageTag" data-page="check">答完有奖励</span>
+      <button id="langBtn" class="lang-btn" onclick="toggleLang()">EN</button>
+    </div>
+  </div>
+
+  <div class="check-box" id="checkBox">
+    <div class="check-q" id="checkQ"></div>
+    <div class="check-opts" id="checkOpts"></div>
+    <div class="check-fb" id="checkFb"></div>
+    <div style="text-align:center;margin-top:8px">
+      <button id="nextCheckBtn" class="next-btn" style="display:none">下一题</button>
+    </div>
+  </div>
+
+  <div id="rewardArea" style="text-align:center;font-size:1.1rem;min-height:40px"></div>
+
+  <div style="text-align:center;margin-top:6px">
+    <a id="backAudit" href="audit.html" style="color:#7fd7ff;font-size:0.8rem">返回终端</a>
+  </div>
+  <div id="quoteLine" class="quote">居安思危，思则有备，有备无患。——《左传》</div>
+  <div id="disclaimer" class="disclaimer">guided interactive simulation · preset outcomes · 不是真实微内核</div>
+</div>
+<script src="data.js"></script>
+<script src="lang.js"></script>
+<script src="check.js"></script>
+</body>
+</html>

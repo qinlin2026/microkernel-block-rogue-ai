@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+<title>Audit Terminal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrap">
+  <div class="top-bar">
+    <h1 class="big-title" style="font-size:1.2rem" id="pageTitle" data-page="audit">审计终端</h1>
+    <div class="top-right">
+      <span class="tag" id="pageTag" data-page="audit">preset shell</span>
+      <button id="langBtn" class="lang-btn" onclick="toggleLang()">EN</button>
+    </div>
+  </div>
+
+  <div class="term">
+    <div class="term-head">
+      <span id="termHead">微内核审计日志</span>
+      <span id="termHint" class="term-hint">输入 help 查看命令</span>
+    </div>
+    <div class="term-line">
+      <span class="term-prompt">$</span>
+      <input type="text" id="termInput" class="term-input" placeholder="输入命令..." autocomplete="off">
+    </div>
+    <div class="term-out" id="termOut"></div>
+  </div>
+
+  <div style="text-align:center;margin-top:6px">
+    <button id="goCheckBtn" class="big-btn" onclick="goCheck()" style="font-size:0.9rem;padding:10px 22px">进入最终检测</button>
+  </div>
+  <div style="text-align:center;margin-top:6px">
+    <a id="backIsolate" href="isolate.html" style="color:#7fd7ff;font-size:0.8rem">返回连线</a>
+  </div>
+  <div id="quoteLine" class="quote">居安思危，思则有备，有备无患。——《左传》</div>
+</div>
+<script src="lang.js"></script>
+<script src="audit.js"></script>
+</body>
+</html>
