@@ -65,14 +65,4 @@ function calcQuota() {
 
 window.onload = function() {
   buildRadar();
-  // 顺便把标题也按语言切一下，简单处理
-  if (currentLang === 'en') {
-    document.getElementById('radarTitle').textContent = '📡 IPC Port Radar · click to toggle';
-    document.getElementById('quotaTitle').textContent = '🧮 Message Quota Calculator';
-    document.getElementById('qMsgLabel').textContent = 'Messages';
-    document.getElementById('qSizeLabel').textContent = 'Size(B) each';
-    document.getElementById('calcBtn').textContent = 'Calc';
-    document.getElementById('radarFb').textContent = 'Green=authorized, gray=idle, red=rogue probing. Click to toggle.';
-    document.getElementById('quotaFb').textContent = 'Queue limit 16 msgs, 256B max each.';
-  }
 };

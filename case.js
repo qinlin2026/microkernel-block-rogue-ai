@@ -1,6 +1,11 @@
 // case.js 新增逃逸案例 简单分支
 
 function caseStep(n) {
+  var intro = document.getElementById('caseIntro');
+  if (intro && currentLang === 'en') {
+    intro.textContent = 'Red square found an old IPC port left open and tries to escape. How do you block it?';
+  }
+
   var fb = document.getElementById('caseFb');
   var opts = document.getElementById('caseOpts');
   if (n === 1) {
