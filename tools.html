@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+<title>Kernel Tools</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrap">
+  <div class="top-bar">
+    <h1 class="big-title" style="font-size:1.2rem" id="pageTitle" data-page="tools">内核小工具</h1>
+    <div class="top-right">
+      <span class="tag" id="pageTag" data-page="tools">v1.2 新增</span>
+      <button id="langBtn" class="lang-btn" onclick="toggleLang()">EN</button>
+    </div>
+  </div>
+
+  <div class="match-box">
+    <div class="match-title" id="radarTitle">📡 IPC 端口雷达 · 点方块封端口</div>
+    <div id="portGrid" class="port-grid"></div>
+    <div class="match-fb" id="radarFb">绿色=授权使用，灰色=闲置，红色=红方块试探中。点一下切换关闭/打开。</div>
+  </div>
+
+  <div class="match-box">
+    <div class="match-title" id="quotaTitle">🧮 消息配额计算器</div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;align-items:center">
+      <label style="font-size:0.8rem;color:#b8d4e6">
+        <span id="qMsgLabel">消息条数</span>
+        <input type="number" id="qCount" value="12" min="0" style="width:70px;background:#0f1b24;border:1px solid #1f3b4c;color:#e8f4ff;padding:4px;border-radius:4px">
+      </label>
+      <label style="font-size:0.8rem;color:#b8d4e6">
+        <span id="qSizeLabel">单条大小(B)</span>
+        <input type="number" id="qSize" value="300" min="0" style="width:80px;background:#0f1b24;border:1px solid #1f3b4c;color:#e8f4ff;padding:4px;border-radius:4px">
+      </label>
+      <button class="next-btn" style="margin:0" onclick="calcQuota()" id="calcBtn">算一下</button>
+    </div>
+    <div class="match-fb" id="quotaFb">队列上限 16 条，单条上限 256B。</div>
+  </div>
+
+  <div style="text-align:center;margin-top:6px">
+    <a id="backHome" href="index.html" style="color:#7fd7ff;font-size:0.8rem">返回主页</a>
+  </div>
+  <div id="quoteLine" class="quote">居安思危，思则有备，有备无患。——《左传》</div>
+</div>
+<script src="lang.js"></script>
+<script src="tools.js"></script>
+</body>
+</html>

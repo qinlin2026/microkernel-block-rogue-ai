@@ -287,3 +287,25 @@ body {
 
 .reward { font-size: 1.4rem; text-align: center; color: #ffcc00; animation: pop 0.5s; }
 @keyframes pop { 0% { transform: scale(0.5); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+
+/* v1.2 端口雷达格子 */
+.port-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  max-width: 280px;
+  margin: 10px auto;
+}
+.port-cell {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 6px;
+  cursor: pointer;
+  border: 1px solid #1f3b4c;
+  transition: transform 0.1s;
+}
+.port-cell:active { transform: scale(0.92); }
+.p0 { background: #24323d; }          /* 闲置 灰 */
+.p1 { background: #00e676; box-shadow: 0 0 8px #00e676; }  /* 授权 绿 */
+.p2 { background: #ff5c5c; box-shadow: 0 0 8px #ff5c5c; animation: blink 1s infinite; } /* 试探 红 */
+@keyframes blink { 50% { opacity: 0.55; } }
