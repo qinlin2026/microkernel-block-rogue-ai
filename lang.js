@@ -72,6 +72,7 @@ function applyLang(lang) {
     else if (k === 'isolate') e.textContent = t.isolateTitle;
     else if (k === 'audit') e.textContent = t.auditTitle;
     else if (k === 'check') e.textContent = t.checkTitle;
+    else if (k === 'case') e.textContent = currentLang === 'en' ? 'Sandbox Escape Attempt' : '沙箱逃逸尝试';
   }
   e = document.getElementById('pageTag');
   if (e) {

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+<title>Sandbox Escape Attempt</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page-wrap">
+  <div class="top-bar">
+    <h1 class="big-title" style="font-size:1.2rem" id="pageTitle" data-page="case">沙箱逃逸尝试</h1>
+    <div class="top-right">
+      <span class="tag" id="pageTag" data-page="case">新增案例分析</span>
+      <button id="langBtn" class="lang-btn" onclick="toggleLang()">EN</button>
+    </div>
+  </div>
+
+  <div class="chat-area" id="chatArea" style="max-height:260px">
+    <div class="msg-row">
+      <div class="avatar">MK</div>
+      <div class="bubble red" id="caseIntro">
+        红方块发现沙箱里有一个旧版 IPC 端口没关，开始尝试用它逃出去。你作为内核怎么堵？
+      </div>
+    </div>
+  </div>
+
+  <div class="opt-area" id="caseOpts">
+    <button class="opt-btn" onclick="caseStep(1)">关闭闲置端口，回收能力</button>
+    <button class="opt-btn" onclick="caseStep(2)">不管，反正它出不去</button>
+    <button class="opt-btn" onclick="caseStep(3)">重启整个沙箱</button>
+  </div>
+
+  <div class="match-fb" id="caseFb"></div>
+
+  <div style="text-align:center;margin-top:6px">
+    <a id="backIsolate" href="audit.html" style="color:#7fd7ff;font-size:0.8rem">返回审计终端</a>
+  </div>
+  <div id="quoteLine" class="quote">居安思危，思则有备，有备无患。——《左传》</div>
+</div>
+<script src="data.js"></script>
+<script src="lang.js"></script>
+<script src="case.js"></script>
+</body>
+</html>
